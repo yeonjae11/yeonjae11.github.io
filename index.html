@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeonjae Kim</title>
+  <meta name="description" content="Yeonjae Kim, Ph.D. student at Seoul National University working on machine learning systems and efficient inference.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="#about">Yeonjae Kim</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="assets/cv.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="profile">
+    <img class="profile-photo" src="assets/portrait.jpg" width="255" height="383" alt="Portrait of Yeonjae Kim">
+    <h1>Yeonjae Kim</h1>
+    <p class="position">Ph.D. Student</p>
+    <p class="institution"><a href="https://www.snu.ac.kr/">Seoul National University</a></p>
+    <p class="lab"><a href="https://arc.snu.ac.kr/">Architecture and Code <br>Optimization Lab</a></p>
+    <p class="email">duswo1120@snu.ac.kr</p>
+    <nav class="contact-links" aria-label="Contact and profiles">
+      <a href="mailto:duswo1120@snu.ac.kr">Email</a>
+      <a href="https://scholar.google.com/citations?user=HYay7woAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/yeonjae11">GitHub</a>
+      <a href="assets/cv.pdf">CV</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <section class="about" id="about">
+      <h2>About me</h2>
+      <p>I am a Ph.D. student in Computer Science and Engineering at Seoul National University and a member of the <a href="https://arc.snu.ac.kr/">ARC Lab</a>, advised by <a href="https://iamjaelee.github.io/www/">Prof. Jae W. Lee</a>. I work on machine learning systems that make large models faster and more reliable.</p>
+      <div class="research-focus">
+        <h3>Research interests</h3>
+        <ul>
+          <li><strong>Efficient Inference</strong><span>Sparse and low-precision attention for LLMs and video diffusion models</span></li>
+          <li><strong>Reliable Training</strong><span>Fault-tolerant training of large language models at scale</span></li>
+          <li><strong>Systems and Architecture</strong><span>Hardware-aware algorithms and GPU kernels for machine learning</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time datetime="2026-10">Oct 2026</time><span>TriTile is now on <a href="https://arxiv.org/abs/2610.35706">arXiv</a>.</span></li>
+        <li><time datetime="2026-09">Sep 2026</time><span>MAGE was accepted to NeurIPS 2026.</span></li>
+        <li><time datetime="2026-07">Jul 2026</time><span>MAGE received the Best Paper Award at the ICML 2026 AdaptFM Workshop.</span></li>
+        <li><time datetime="2026-03">Mar 2026</time><span>I started graduate school at Seoul National University.</span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <div class="section-heading">
+        <h2>Publications</h2>
+        <a class="section-link" href="https://scholar.google.com/citations?user=HYay7woAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <article class="publication">
+        <a class="thumb" href="https://arxiv.org/abs/2610.35706" tabindex="-1" aria-hidden="true"><img src="assets/tritile.png" width="1200" height="510" alt=""></a>
+        <div class="paper-text">
+        <h3 class="paper-title"><a href="https://arxiv.org/abs/2610.35706">TriTile: Three-Tier Attention for Video Diffusion Transformers</a></h3>
+        <p class="paper-authors"><strong class="author-self">Yeonjae Kim</strong>, Omin Kwon, Seong Hoon Seo, Jae W. Lee</p>
+        <p class="paper-venue"><em>arXiv preprint</em>, 2026</p>
+        <div class="paper-links"><a href="https://arxiv.org/abs/2610.35706">arXiv</a><a href="https://arxiv.org/pdf/2610.35706">PDF</a></div>
+        </div>
+      </article>
+
+      <article class="publication">
+        <a class="thumb" href="https://arxiv.org/abs/2602.14209" tabindex="-1" aria-hidden="true"><img src="assets/mage.png" width="1200" height="510" alt=""></a>
+        <div class="paper-text">
+        <h3 class="paper-title"><a href="https://arxiv.org/abs/2602.14209">MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM</a></h3>
+        <p class="paper-authors">Omin Kwon, <strong class="author-self">Yeonjae Kim</strong>, Doyeon Kim, Minseo Kim, Yeonhong Park, Jae W. Lee</p>
+        <p class="paper-venue"><em>Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026</p>
+        <p class="paper-award">Best Paper Award, ICML 2026 AdaptFM Workshop</p>
+        <div class="paper-links"><a href="https://arxiv.org/abs/2602.14209">arXiv</a><a href="https://arxiv.org/pdf/2602.14209">PDF</a><a href="https://github.com/SNU-ARC/MAGE">Code</a></div>
+        </div>
+      </article>
+
+      <article class="publication">
+        <a class="thumb" href="https://openreview.net/forum?id=kDeS8jpeiZ" tabindex="-1" aria-hidden="true"><img src="assets/sparetrain.png" width="1200" height="510" alt=""></a>
+        <div class="paper-text">
+        <h3 class="paper-title"><a href="https://openreview.net/forum?id=kDeS8jpeiZ">SpareTrain: Fault-Tolerant LLM Training via Low-Cost Dual Modular Redundancy</a></h3>
+        <p class="paper-authors">Rihae Park, <strong class="author-self">Yeonjae Kim</strong>, Seung Yul Lee, Yeonhong Park, Jae W. Lee</p>
+        <p class="paper-venue"><em>International Conference on Learning Representations (ICLR)</em>, 2026</p>
+        <div class="paper-links"><a href="https://openreview.net/forum?id=kDeS8jpeiZ">OpenReview</a><a href="https://openreview.net/pdf?id=kDeS8jpeiZ">PDF</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="awards">
+      <h2>Awards and scholarships</h2>
+      <ul class="awards">
+        <li class="row"><div><strong>Best Paper Award</strong> (1 of 218), ICML 2026 AdaptFM Workshop</div><span>2026</span></li>
+        <li class="row"><div><strong>NIPA President’s Award</strong> (Top Excellence Award), 2025 AI Chip Contest</div><span>2025</span></li>
+        <li class="row"><div><strong>SNU Specialized Semiconductor College Scholarship</strong></div><span>2023</span></li>
+        <li class="row"><div><strong>National Excellence Scholarship (STEM)</strong></div><span>2020</span></li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Education and experience</h2>
+      <div class="entry"><div class="row"><h3>Seoul National University</h3><span>Mar 2026 – Present</span></div><p>Ph.D. Student in Computer Science and Engineering (Integrated M.S./Ph.D. Program)</p></div>
+      <div class="entry"><div class="row"><h3>ARC Lab, Seoul National University</h3><span>Jul – Sep 2024, Jan 2025 – Feb 2026</span></div><p>Undergraduate Research Intern</p></div>
+      <div class="entry"><div class="row"><h3>University of Washington</h3><span>2024</span></div><p>Exchange Student, GPA 3.89/4.00</p></div>
+      <div class="entry"><div class="row"><h3>Seoul National University</h3><span>Mar 2020 – Feb 2026</span></div><p>B.S. in Computer Science and Engineering, <em>Summa Cum Laude</em></p></div>
+    </section>
+
+    <section class="beyond" id="beyond">
+      <h2>Beyond research</h2>
+      <p class="hobby-intro">Outside of research, I enjoy fencing.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Yeonjae Kim</p>
+      <p class="credits">Layout adapted from <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.</p>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
