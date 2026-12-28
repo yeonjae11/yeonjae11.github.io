@@ -195,3 +195,4 @@ button.thumb img { box-sizing: border-box; padding: 6px; }
 .school { display: flex; align-items: center; gap: 9px; }
 .school img { width: auto; height: 28px; }
 .row:has(.school) { align-items: center; }
+.school img.uw { width: 27px; height: auto; }
