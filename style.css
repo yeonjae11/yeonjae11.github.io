@@ -190,3 +190,8 @@ button.thumb { padding: 0; overflow: hidden; }
 .venue-badge { display: block; padding: 0 10px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 700; line-height: 27px; letter-spacing: .2px; text-align: center; }
 .venue-badge.preprint { background: #6b7280; }
 button.thumb img { box-sizing: border-box; padding: 6px; }
+
+/* University emblem beside the school name */
+.school { display: flex; align-items: center; gap: 9px; }
+.school img { width: auto; height: 28px; }
+.row:has(.school) { align-items: center; }
