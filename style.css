@@ -180,3 +180,7 @@ button.thumb { width: 100%; margin: 0; font: inherit; cursor: zoom-in; appearanc
 .figure-pop p { margin: 12px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
 .figure-pop button { position: absolute; top: 6px; right: 12px; padding: 4px 8px; border: 0; background: none; color: var(--muted); font-size: 24px; line-height: 1; cursor: pointer; }
 @media (max-width: 760px) { .publication { grid-template-columns: 1fr; } button.thumb { max-width: none; } .figure-pop { padding: 40px 12px 12px; } .figure-pop img { width: 760px; max-width: none; } }
+
+/* Contact icons */
+.contact-links a { display: inline-flex; align-items: center; gap: 6px; }
+.icon { width: 14px; height: 14px; flex: none; fill: currentColor; }
