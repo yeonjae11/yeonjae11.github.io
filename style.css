@@ -159,3 +159,14 @@ footer .credits a { color: #7c8582; }
 .research-focus li + li { margin-top: 8px; }
 .research-focus strong { font-weight: 500; color: #22262a; }
 @media (max-width: 760px) { .research-focus li { grid-template-columns: 1fr; padding: 4px 0 4px 14px; } }
+
+/* Profile photo swap: hover on desktop, tap or keyboard focus elsewhere */
+.photo-swap { position: relative; width: 170px; margin-bottom: 22px; cursor: pointer; outline-offset: 3px; -webkit-tap-highlight-color: transparent; }
+.photo-swap .profile-photo { width: 100%; height: auto; margin: 0; float: none; }
+.photo-swap .photo-alt { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity .35s ease; object-position: 50% 0; }
+.photo-swap:hover .photo-alt, .photo-swap:focus .photo-alt { opacity: 1; }
+.photo-swap:focus:not(:focus-visible) { outline: none; }
+.fencing-results { margin-top: 14px; }
+@media (max-width: 760px) { .photo-swap { width: 100px; float: right; margin: 3px 0 12px 20px; } }
+@media (prefers-reduced-motion: reduce) { .photo-swap .photo-alt { transition: none; } }
+@media print { .photo-swap .photo-alt { display: none; } }
