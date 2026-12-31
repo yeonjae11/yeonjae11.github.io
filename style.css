@@ -92,8 +92,6 @@ h2 { color: #22262a; font-size: 25px; line-height: 1.3; font-weight: 400; letter
 footer { padding: 21px 0 30px; border-top: 1px solid var(--line); color: #838b88; font-size: 12px; }
 footer p { margin: 0 0 7px; }
 footer nav { display: flex; flex-wrap: wrap; gap: 7px 16px; }
-footer .credits { font-size: 11px; margin-top: 14px; }
-footer .credits a { color: #7c8582; }
 @media (min-width: 1500px) { .page { margin-top: 70px; } }
 @media (max-width: 1000px) { .page { grid-template-columns: 215px minmax(0, 1fr); gap: 40px; } .profile h1 { font-size: 32px; } }
 @media (max-width: 760px) {
